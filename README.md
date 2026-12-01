@@ -827,8 +827,10 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 ### T12 · Multi-Agent
 
 - 📄 🆓 [**A Survey on LLM-based Autonomous Agents**](https://arxiv.org/abs/2308.11432) — Wang et al.
+- 📄 🆓 [**AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search**](https://arxiv.org/abs/2608.11250) — Ye et al. A proposer agent and an adversarial reviewer search for alpha factors, and the reviewer reruns each evaluation and can veto it. On WorldQuant BRAIN, 17 of 60 submissions reached SPECTACULAR.
 - 📄 🆓 [**AutoGen**](https://arxiv.org/abs/2308.08155) — Wu et al.
 - 📄 🆓 [**AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing**](https://arxiv.org/abs/2602.17607) — Du et al. A team of agents writes and checks classical PDE solvers from a plain-language problem statement. On the CodePDE tasks, its errors are about six orders of magnitude lower than the CodePDE methods and FNO.
+- 📄 🆓 [**AutoSR: Automatic Symbolic Regression by Searching Research States**](https://arxiv.org/abs/2608.16876) — Zhang et al. Proposer and reviewer agents search over research states for symbolic equations. It exactly recovered three cp3-bench equations that 12 published systems could not solve.
 - 📄 🆓 [**CAMEL: Communicative Agents for Mind Exploration**](https://arxiv.org/abs/2303.17760) — Li et al.
 - 📄 🆓 [**MetaGPT**](https://arxiv.org/abs/2308.00352) — Hong et al.
 - 📄 🆓 [**OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents**](https://arxiv.org/abs/2504.16918) — Thind et al. Formulator, planner, coder, and critic agents turn a plain-language optimization problem into solver code. It reaches 88.1% on NLP4LP and 82.3% on Optibench.
