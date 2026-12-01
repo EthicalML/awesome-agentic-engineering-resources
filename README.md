@@ -513,6 +513,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 - 🆓 [**Function calling with LLMs: a practical guide**](https://www.promptingguide.ai/applications/function_calling) — DAIR.AI.
 - ⭐ 🆓 [**Introducing the Model Context Protocol**](https://www.anthropic.com/news/model-context-protocol) — Anthropic.
 - 🆓 [**Tool use is eating the world**](https://latent.space/p/tools) — Latent Space.
+- 🆓 [**What a Neuro-Symbolic BFCL AI Test Revealed**](https://www.iunera.com/kraken/machine-learning-ai/what-a-neuro-symbolic-bfcl-ai-test-revealed-about-the-anthropic-ipo/) — Benchmark evaluation on UC Berkeley BFCL V4 showing how deterministic schema and abstention guards allow an 800M local model to handle multi-step tool chaining without silent parameter guessing.
 
 ### T11 · Orchestration & Design Patterns
 
