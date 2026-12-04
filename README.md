@@ -506,6 +506,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 - ⭐ 🆓 [**Lost in the Middle: How Language Models Use Long Contexts**](https://arxiv.org/abs/2307.03172) — Liu et al.
 - 🆓 [**Memory for agents**](https://blog.langchain.com/memory-for-agents/) — LangChain.
 - 🆓 [**The agentic memory stack**](https://www.letta.com/blog/memgpt) — Letta (MemGPT).
+- 🆓 [**One Brain, Many Agents: a reviewed memory shared by Claude Code and Codex**](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html) — Michael Agent Lab.
 
 ### T10 · Tool Use, Function Calling & MCP
 
