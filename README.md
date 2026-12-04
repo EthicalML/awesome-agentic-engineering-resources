@@ -1197,6 +1197,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 - ⭐ 📰 🆓 [**Latent Space**](https://www.latent.space/) — swyx. The AI-engineering newsletter of record.
 - 📰 🆓 [**Machine Learning Engineer Newsletter**](https://ethical.institute/mle.html) — Alejandro Saucedo. Weekly production-ML curation.
 - 📰 🆓 [**MLOps Community newsletter**](https://mlops.community/) — MLOps Community.
+- 📰 🆓 [**PastAGI Weekly**](https://www.pastagi.com/newsletter) — Serving-math audits, benchmark skepticism, and honest tool reviews for AI builders.
 - 📰 🆓 [**Simon Willison's Weblog**](https://simonwillison.net/) — RSS/email. Daily real-time coverage of tools and agents.
 - ⭐ 📰 🆓 [**The Batch**](https://www.deeplearning.ai/the-batch/) — Andrew Ng / DeepLearning.AI. Weekly AI-engineering digest.
 - 📰 🆓 [**The Data Exchange**](https://thedataexchange.media/) — Ben Lorica.
