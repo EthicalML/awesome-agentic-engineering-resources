@@ -836,6 +836,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 - 📄 🆓 [**AutoSR: Automatic Symbolic Regression by Searching Research States**](https://arxiv.org/abs/2608.16876) — Zhang et al. Proposer and reviewer agents search over research states for symbolic equations. It exactly recovered three cp3-bench equations that 12 published systems could not solve.
 - 📄 🆓 [**CAMEL: Communicative Agents for Mind Exploration**](https://arxiv.org/abs/2303.17760) — Li et al.
 - 📄 🆓 [**MetaGPT**](https://arxiv.org/abs/2308.00352) — Hong et al.
+- 📄 🆓 [**NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning**](https://arxiv.org/abs/2605.16757) — Lu et al. Role-free agent nodes exchange text messages along a network topology, and their per-agent LoRA adapters are trained jointly with REINFORCE from a single shared terminal reward. Depth, width, connectivity, and progressive growth are studied as scaling axes.
 - 📄 🆓 [**OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents**](https://arxiv.org/abs/2504.16918) — Thind et al. Formulator, planner, coder, and critic agents turn a plain-language optimization problem into solver code. It reaches 88.1% on NLP4LP and 82.3% on Optibench.
 
 ### T13 · Evaluation
