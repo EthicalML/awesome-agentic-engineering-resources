@@ -843,6 +843,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 
 - 📄 🆓 [**HELM: Holistic Evaluation of Language Models**](https://arxiv.org/abs/2211.09110) — Liang et al.
 - 📄 🆓 [**Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena**](https://arxiv.org/abs/2306.05685) — Zheng et al.
+- 📄 🆓 [**What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification**](https://www.researchsquare.com/article/rs-10060294/v1) — Ren et al. Codes 56 autonomous research systems on seven axes and reviews their benchmarks and verification; only 4 systems gate paper-level claims, and none gates a full manuscript.
 - 📄 🆓 [**Who Validates the Validators?**](https://arxiv.org/abs/2404.12272) — Shankar et al.
 
 ### T14 · Observability
