@@ -724,6 +724,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 - 📋 🆓 [**MITRE ATLAS**](https://atlas.mitre.org/) — Adversarial Threat Landscape for AI Systems (T15).
 - 📋 🆓 [**NIST AI Risk Management Framework**](https://www.nist.gov/itl/ai-risk-management-framework) — NIST (T16).
 - 📋 🆓 [**OpenAI's prompt-engineering playbook**](https://platform.openai.com/docs/guides/prompt-engineering) — OpenAI (T7).
+- 📋 🆓 [**orca-starter**](https://github.com/Tains-Max/orca-starter) — Plain-English starting manual and MIT-licensed Markdown skill pack (`orca-starter` and `orca-for-everyone`) for everyday AI assistant users across Orca, Claude Code, Codex, Gemini, and Cursor, covering true-vs-shared quota pools, six red-line guardrails, persistent Never-Again memory, and project-scoped skill adoption (Tains-Max, 2026) (T3).
 - 📋 🆓 [**OWASP Top 10 for LLM Applications**](https://genai.owasp.org/llm-top-10/) — OWASP. The security-pattern catalogue (T15).
 - ⭐ 📋 🆓 [**Patterns for Building LLM-based Systems & Products**](https://eugeneyan.com/writing/llm-patterns/) — Eugene Yan (T6).
 - 📋 🆓 [**Prompt-injection defence patterns**](https://simonwillison.net/2023/Apr/14/worst-that-can-happen/) — Simon Willison (T15).
