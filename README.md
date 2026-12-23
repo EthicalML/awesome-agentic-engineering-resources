@@ -206,6 +206,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 ### T10 · Tool Use, Function Calling & MCP
 
 - 🆓 [**Function calling guide**](https://platform.openai.com/docs/guides/function-calling) — OpenAI. The canonical reference for structured tool calls.
+- 🆓 [**Health Vietnam Remote MCP & Clinical Skills**](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools) and 5 CC-BY-4.0 `SKILL.md` workflows exposing 60 stateless clinical calculators (60/60 via MCP), 52 evidence-based health quiz methodologies, 134,700+ Vietnam medical & BHYT facilities, and localized Methodology Centers (educational reference only, Zero-PHI).
 - ⭐ 🆓 [**Introducing the Model Context Protocol**](https://www.anthropic.com/news/model-context-protocol) — Anthropic (2024). The canonical introduction to MCP.
 - ⭐ 🆓 [**Model Context Protocol — Specification**](https://modelcontextprotocol.io/) — Open protocol docs and SDKs.
 - 🆓 [**No Stairs Please MCP**](https://nostairsplease.com/mcp) — Remote MCP server with OAuth 2.1 for searching 2,200+ North American live-music venues, load-in stairs, and drive-time tour routing.
