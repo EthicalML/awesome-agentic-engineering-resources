@@ -309,6 +309,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 - 🧑‍🎓 🆓 [**Anthropic Prompt Engineering Interactive Tutorial**](https://github.com/anthropics/prompt-eng-interactive-tutorial) — Anthropic. Hands-on, notebook-based.
 - ⭐ 🧑‍🎓 🆓 [**ChatGPT Prompt Engineering for Developers**](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/) — Andrew Ng & Isa Fulford (OpenAI).
 - 🧑‍🎓 🆓 [**Prompt Engineering Guide (DAIR.AI)**](https://www.promptingguide.ai/) — Self-paced, continuously updated.
+- 🧑‍🎓 🆓 [**trainwithagents: a free 7-day course**](https://trainwithagents.com/missions): trainwithagents. Each of its 23 missions is one prompt you run in your own AI on your own work, then paste back for a score.
 
 ### T8 · Retrieval-Augmented Generation (RAG)
 
