@@ -453,6 +453,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 ### T1 · Coding Agents & AI-Assisted Development
 
 - 🆓 [**Agentic Coding: The Future of Software Development**](https://lucumr.pocoo.org/2025/6/12/agentic-coding/) — Armin Ronacher.
+- 🆓 [**AI Coding CLI Versions, Default Models & Official Limits**](https://lidnight.app/en/intel/ai-coding-cli-limits.html) — The Late Edition. Primary-source comparison of official versions, default models, rate limits, and breaking changes across Claude Code, OpenAI Codex CLI, Gemini CLI, GitHub Copilot CLI, and OpenCode.
 - ⭐ 🆓 [**Here's how I use LLMs to help me write code**](https://simonwillison.net/2025/Mar/11/using-llms-for-code/) — Simon Willison.
 - 🆓 [**Revenge of the junior developer**](https://sourcegraph.com/blog/revenge-of-the-junior-developer) — Steve Yegge (Sourcegraph).
 - 🆓 [**The death of the stubborn developer**](https://www.sourcegraph.com/blog/the-death-of-the-junior-developer) — Steve Yegge.
