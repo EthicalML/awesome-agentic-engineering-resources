@@ -207,6 +207,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 
 ### T10 · Tool Use, Function Calling & MCP
 
+- 🆓 [**ChronoVM Swarm Cookbooks, Open-Proof Benchmarks & Remote MCP**](https://github.com/apenugon/chronovm) — Open-proof benchmark methodology, 10 runnable agent swarm cookbooks (Claude, OpenAI, LangGraph, Pydantic AI, Strands, Temporal, RLVR), `SKILL.md` workflow, and hosted Streamable HTTP MCP server (`https://chronovm.com/mcp`, Official MCP Registry `io.github.apenugon/chronovm`) with zero-auth Tier-0 WebAssembly & cost-calculator tools.
 - 🆓 [**Function calling guide**](https://platform.openai.com/docs/guides/function-calling) — OpenAI. The canonical reference for structured tool calls.
 - 🆓 [**Health Vietnam Remote MCP & Clinical Skills**](https://github.com/healthvietnam/healthvietnam.com) — Zero-auth Streamable HTTP MCP server (`https://healthvietnam.com/mcp`, 12 read-only tools) and 5 CC-BY-4.0 `SKILL.md` workflows exposing 60 stateless clinical calculators (60/60 via MCP), 52 evidence-based health quiz methodologies, 134,700+ Vietnam medical & BHYT facilities, and localized Methodology Centers (educational reference only, Zero-PHI).
 - ⭐ 🆓 [**Introducing the Model Context Protocol**](https://www.anthropic.com/news/model-context-protocol) — Anthropic (2024). The canonical introduction to MCP.
