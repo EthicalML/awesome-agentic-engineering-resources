@@ -723,6 +723,7 @@ Please review our [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting a PR �
 - 📋 🆓 [**Anthropic's prompt engineering overview**](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview) — Anthropic (T7).
 - ⭐ 📋 🆓 [**Building effective agents**](https://www.anthropic.com/engineering/building-effective-agents) — Anthropic. The canonical pattern taxonomy (T11).
 - 📋 🆓 [**Claude Code: best practices for agentic coding**](https://www.anthropic.com/engineering/claude-code-best-practices) — Anthropic (T1/T3).
+- 📋 🆓 [**Fail-Closed Ed25519 Mandates for Enterprise AI Agents**](https://quorumproof.com/blog/fail-closed-ed25519-mandates-for-enterprise-agents/) — External broker pattern for verifying RFC 8785 canonical JSON mandates with detached Ed25519 signatures, UTC expiry, spend caps, and single-use replay guards before tool execution, with a runnable Python test vector (QuorumProof, 2026) (T15).
 - 📋 🆓 [**Instructor's RAG patterns**](https://python.useinstructor.com/blog/2024/10/23/systematically-improving-your-rag/) — Jason Liu (T8).
 - 📋 🆓 [**LangGraph design patterns**](https://langchain-ai.github.io/langgraph/concepts/) — LangChain (T11/T12).
 - 📋 🆓 [**LLM observability playbook**](https://hamel.dev/blog/posts/evals/) — Hamel Husain (T13/T14).
